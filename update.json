@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "notes": "Stable macOS permissions and built-in update checks. Windows now includes an installer that can update the installed app.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v0.2.2/Scale-Producer-macOS-0.2.2.zip",
-    "sha256": "e2f41c2817afd2d2949e0b2711fa5b67a7f34766d10e72542b673203ed91d23d"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v0.2.3/Scale-Producer-macOS-0.2.3.zip",
+    "sha256": "37c811233bbd8996da2c95130c4487172010a26c729666078a82d8f94685abeb"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v0.2.2/Scale-Producer-Windows-0.2.2-setup.exe",
-    "sha256": "99aa92d08867d4d3229674cd98ed7ce07595ad04d01598244bde39257dfc94ea"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v0.2.3/Scale-Producer-Windows-0.2.3-setup.exe",
+    "sha256": "23a711a9694e4e679a304b225cbf1f7eb885b8a822094a6020f24a0bb7d60da1"
   }
 }
