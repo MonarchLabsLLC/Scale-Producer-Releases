@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.0.0",
-  "notes": "Full Scale Producer 1.0.0 release: multi-track timeline editor, composited MP4 + separate source recording, scene layouts & backgrounds, advanced teleprompter with detached window, 42 animated compositions, 16 sound effects, captions & transcript editor, .scaleproducer project bundles, settings/permissions/shortcuts/diagnostics, and in-app User Guide across macOS and Windows.",
+  "version": "1.1.0",
+  "notes": "Scale Producer 1.1.0: top-of-app & under-notch pop-out teleprompter with draggable dashed reading bar and width/font/speed controls, 16:9 visual layout preview cards, calm Settings missing permissions guide (zero startup popups), live MCP server & control bridge, and 6 coding-agent CLI connectors (Claude Code, Codex, Cursor, Grok Build, Antigravity, OpenCode).",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.0.0/Scale-Producer-macOS-1.0.0.zip",
-    "sha256": "4283a5bb9631f862a1eadd572f873f435e6520010f09f03ff84dd4a6390dda7b"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.1.0/Scale-Producer-macOS-1.1.0.zip",
+    "sha256": "b4c44c75c852a92a9dc90e0930bfb39d3dc29517b9c04c1f48f9d2be6d573d28"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.0.0/Scale-Producer-Windows-1.0.0-setup.exe",
-    "sha256": "50f321c3d5f997b91d89cd67ab7b281c95dfabb70c4884774bbd63bb978d6d29"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.1.0/Scale-Producer-Windows-1.1.0-setup.exe",
+    "sha256": "bb19ae53caffb6412506bae9c11e9eea830127bf548510467bea199b324b7bd7"
   }
 }
