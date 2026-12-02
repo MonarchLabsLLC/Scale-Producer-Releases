@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.1.0",
-  "notes": "Scale Producer 1.1.0: top-of-app & under-notch pop-out teleprompter with draggable dashed reading bar and width/font/speed controls, 16:9 visual layout preview cards, calm Settings missing permissions guide (zero startup popups), live MCP server & control bridge, and 6 coding-agent CLI connectors (Claude Code, Codex, Cursor, Grok Build, Antigravity, OpenCode).",
+  "version": "1.2.0",
+  "notes": "Scale Producer 1.2.0: spoken-word voice-following teleprompter with pause & ad-lib hold, independent Light/Dark teleprompter mode toggle (defaults to studio Dark even in Light mode), and a native formatted in-app User Guide across macOS and Windows.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.1.0/Scale-Producer-macOS-1.1.0.zip",
-    "sha256": "b4c44c75c852a92a9dc90e0930bfb39d3dc29517b9c04c1f48f9d2be6d573d28"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.0/Scale-Producer-macOS-1.2.0.zip",
+    "sha256": "8f45ea255bcc458aa5359fb2845df594a76a99adf4d7b8a5f24479034f74e371"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.1.0/Scale-Producer-Windows-1.1.0-setup.exe",
-    "sha256": "bb19ae53caffb6412506bae9c11e9eea830127bf548510467bea199b324b7bd7"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.0/Scale-Producer-Windows-1.2.0-setup.exe",
+    "sha256": "7c85cb7fc48b6607e58f64005eb81837f55a7aa250478786b3976fbc55d028d5"
   }
 }
