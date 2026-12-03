@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.2.0",
-  "notes": "Scale Producer 1.2.0: spoken-word voice-following teleprompter with pause & ad-lib hold, independent Light/Dark teleprompter mode toggle (defaults to studio Dark even in Light mode), and a native formatted in-app User Guide across macOS and Windows.",
+  "version": "1.2.1",
+  "notes": "Scale Producer 1.2.1: Settings now opens as a large pop-up modal sheet with Back and Done/Close buttons on macOS and Windows so your active Studio or Editor workspace stays untouched underneath.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.0/Scale-Producer-macOS-1.2.0.zip",
-    "sha256": "8f45ea255bcc458aa5359fb2845df594a76a99adf4d7b8a5f24479034f74e371"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.1/Scale-Producer-macOS-1.2.1.zip",
+    "sha256": "585ae8edfad03fa2245a8816c7dcedaef0fda41b8e2d62d89147a074e72e65b7"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.0/Scale-Producer-Windows-1.2.0-setup.exe",
-    "sha256": "7c85cb7fc48b6607e58f64005eb81837f55a7aa250478786b3976fbc55d028d5"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.1/Scale-Producer-Windows-1.2.1-setup.exe",
+    "sha256": "65bd725bc4437f0f9ef1a9b789abffb4818e0f75675d55322046e7fcd18e6077"
   }
 }
