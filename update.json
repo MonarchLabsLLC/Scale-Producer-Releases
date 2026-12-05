@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.2.1",
-  "notes": "Scale Producer 1.2.1: Settings now opens as a large pop-up modal sheet with Back and Done/Close buttons on macOS and Windows so your active Studio or Editor workspace stays untouched underneath.",
+  "version": "1.2.2",
+  "notes": "Scale Producer 1.2.2: Native macOS Eye Contact Correction powered on-device by Apple Vision and CoreML, with live Studio preview beside the Teleprompter, non-destructive Editor inspector controls (Strength, Vertical/Horizontal Teleprompter Offsets, live Before/After preview), blink & head-turn gating, and MP4 export support.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.1/Scale-Producer-macOS-1.2.1.zip",
-    "sha256": "585ae8edfad03fa2245a8816c7dcedaef0fda41b8e2d62d89147a074e72e65b7"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.2/Scale-Producer-macOS-1.2.2.zip",
+    "sha256": "2e1c61afb8b46f470f95461ba573cfd1ea83aeb1c16a4645605fb179b19a923a"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.1/Scale-Producer-Windows-1.2.1-setup.exe",
-    "sha256": "65bd725bc4437f0f9ef1a9b789abffb4818e0f75675d55322046e7fcd18e6077"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.2/Scale-Producer-Windows-1.2.2-setup.exe",
+    "sha256": "da1d3924029bb4ed5e00c20503fe13ee7862323e8ff02d61dd7e439dfe5742a2"
   }
 }
