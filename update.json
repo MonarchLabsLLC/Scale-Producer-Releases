@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.3.1",
-  "notes": "Scale Producer 1.3.1: Smart on-device Voice-Follow teleprompter with zero API key, automatic Off-script — paused ad-lib detection, and wide fuzzy auto-resume; collapsible Cmd+B / Ctrl+B slim icon sidebar rail; Scale Studio app switcher; updated localizations and user guides.",
+  "version": "1.3.2",
+  "notes": "Scale Producer 1.3.2: One-click Make Hallmark Short handoff to Scale Video Editor across macOS, Windows, and MCP tool #21 (open_in_hallmark_short); automatic best-clip resolution and atomic scale-studio-handoff.json handoff; updated localizations and user guides.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.1/Scale-Producer-macOS-1.3.1.zip",
-    "sha256": "0a3a83f7423d2ef9388e5ea835639b0b37081890660957eb3e47232ff92987e4"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.2/Scale-Producer-macOS-1.3.2.zip",
+    "sha256": "1857a399e0dc08ddc791fec94e7dce2c61fb1dbae719c91fb378b49fa818a3bf"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.1/Scale-Producer-Windows-1.3.1-setup.exe",
-    "sha256": "59ae8fe060c3abda3c9ddd7bd8f643273dc820a10f6530f77dc7da0da208fa4a"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.2/Scale-Producer-Windows-1.3.2-setup.exe",
+    "sha256": "fc3ae91e64207c33d4a2f68c2a0f632bd2b9470dfb8277a1fb5b02b179c52918"
   }
 }
