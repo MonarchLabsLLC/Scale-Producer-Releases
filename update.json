@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.3.0",
-  "notes": "Scale Producer 1.3.0: Multi-language localization across macOS and Windows (EN, FR, ES, DE, IT), one-click Open in FilmCraft handoff (with automatic multi-track .fcproj timeline generation and open_in_filmcraft MCP tool), shared Scale Video Suite settings and sign-in mirror, and the 5-item top-left App Switcher.",
+  "version": "1.3.1",
+  "notes": "Scale Producer 1.3.1: Smart on-device Voice-Follow teleprompter with zero API key, automatic Off-script — paused ad-lib detection, and wide fuzzy auto-resume; collapsible Cmd+B / Ctrl+B slim icon sidebar rail; Scale Studio app switcher; updated localizations and user guides.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.0/Scale-Producer-macOS-1.3.0.zip",
-    "sha256": "3438089ea96706dd6c1b72cf70815e7d495d189f1a28778c6febd58433a6c067"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.1/Scale-Producer-macOS-1.3.1.zip",
+    "sha256": "0a3a83f7423d2ef9388e5ea835639b0b37081890660957eb3e47232ff92987e4"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.0/Scale-Producer-Windows-1.3.0-setup.exe",
-    "sha256": "8f2474a7cbbfede5f7035eecdb226fc80e4ca099fbdeb437ed4ca9f0e1023635"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.1/Scale-Producer-Windows-1.3.1-setup.exe",
+    "sha256": "59ae8fe060c3abda3c9ddd7bd8f643273dc820a10f6530f77dc7da0da208fa4a"
   }
 }
