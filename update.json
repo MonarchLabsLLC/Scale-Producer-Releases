@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.2.2",
-  "notes": "Scale Producer 1.2.2: Native macOS Eye Contact Correction powered on-device by Apple Vision and CoreML, with live Studio preview beside the Teleprompter, non-destructive Editor inspector controls (Strength, Vertical/Horizontal Teleprompter Offsets, live Before/After preview), blink & head-turn gating, and MP4 export support.",
+  "version": "1.3.0",
+  "notes": "Scale Producer 1.3.0: Multi-language localization across macOS and Windows (EN, FR, ES, DE, IT), one-click Open in FilmCraft handoff (with automatic multi-track .fcproj timeline generation and open_in_filmcraft MCP tool), shared Scale Video Suite settings and sign-in mirror, and the 5-item top-left App Switcher.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.2/Scale-Producer-macOS-1.2.2.zip",
-    "sha256": "2e1c61afb8b46f470f95461ba573cfd1ea83aeb1c16a4645605fb179b19a923a"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.0/Scale-Producer-macOS-1.3.0.zip",
+    "sha256": "3438089ea96706dd6c1b72cf70815e7d495d189f1a28778c6febd58433a6c067"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.2.2/Scale-Producer-Windows-1.2.2-setup.exe",
-    "sha256": "da1d3924029bb4ed5e00c20503fe13ee7862323e8ff02d61dd7e439dfe5742a2"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.0/Scale-Producer-Windows-1.3.0-setup.exe",
+    "sha256": "8f2474a7cbbfede5f7035eecdb226fc80e4ca099fbdeb437ed4ca9f0e1023635"
   }
 }
