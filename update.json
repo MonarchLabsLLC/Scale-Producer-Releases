@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.4.1",
-  "notes": "Scale Producer 1.4.1: Smooth AppKit drag handle and blank-toolbar dragging on the popped-out teleprompter with 200ms debounced frame saving; opaque theme-matched titlebar with zero bleed-through; wider 860px default toolbar with crisp Demo, Hidden/Visible, and Snap Top controls; renamed Make Hallmark Short to Make Viral Short across macOS, Windows, guides & locales; and post-update macOS Screen Recording re-toggle guidance.",
+  "version": "1.4.2",
+  "notes": "Scale Producer 1.4.2: Third-Party Teleprompter Assets Export for Elgato Prompter, PromptSmart, Teleprompter Premium, BIGVU, iPad, Word/Pages, Google Docs & glass prompters — export All Scenes or Current Scene (with Spoken Words Only toggle) as .txt, 28pt .rtf, .md, timed .srt, standalone offline .html with Mirror Horizontal, one-click Complete Teleprompter Pack folder, Copy to Clipboard, File menu access, and the export_teleprompter_assets MCP tool.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.1/Scale-Producer-macOS-1.4.1.zip",
-    "sha256": "34d12764805d1c20f635feba612f3edfd660140a7621e68687480e56df134561"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.2/Scale-Producer-macOS-1.4.2.zip",
+    "sha256": "82872643e3a70cdf50a9f58fcab90a7c6671b660401b4fba0e766dbbb37a4dda"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.1/Scale-Producer-Windows-1.4.1-setup.exe",
-    "sha256": "901a7c6e225c8bc57359979d66786fcbd222c4c2742291496c7c362ae90fea97"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.2/Scale-Producer-Windows-1.4.2-setup.exe",
+    "sha256": "a8e5b062ec635a711fe1fda49b603e2dea6b5807e5b2aec602b4b2adfcd88788"
   }
 }
