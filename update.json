@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.4.2",
-  "notes": "Scale Producer 1.4.2: Third-Party Teleprompter Assets Export for Elgato Prompter, PromptSmart, Teleprompter Premium, BIGVU, iPad, Word/Pages, Google Docs & glass prompters — export All Scenes or Current Scene (with Spoken Words Only toggle) as .txt, 28pt .rtf, .md, timed .srt, standalone offline .html with Mirror Horizontal, one-click Complete Teleprompter Pack folder, Copy to Clipboard, File menu access, and the export_teleprompter_assets MCP tool.",
+  "version": "2.0.0",
+  "notes": "Scale Producer 2.0.0: Borumi-style simplicity overhaul (2-Card Launcher, 3-Step Script > Record > Edit bottom bar, Zero-Cockpit Clean Reading Mode teleprompter, 9-icon single-open Edit rail, Transcript-Based Editing with in-place Edit & Delete ripple-cut, Take Archive & Immediate Take Review), real local FFmpeg Audio Sweetening (Sweeten Audio / Enhance Voice & Remove Noise), Version History (You vs AI snapshots), zero-config Scale Producer AI Workspace, and 28 live MCP tools across macOS & Windows.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.2/Scale-Producer-macOS-1.4.2.zip",
-    "sha256": "82872643e3a70cdf50a9f58fcab90a7c6671b660401b4fba0e766dbbb37a4dda"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v2.0.0/Scale-Producer-macOS-2.0.0.zip",
+    "sha256": "966470ef983e34ea23664b0217ca73883ac4a32068e706d801283609cd5b05d8"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.2/Scale-Producer-Windows-1.4.2-setup.exe",
-    "sha256": "a8e5b062ec635a711fe1fda49b603e2dea6b5807e5b2aec602b4b2adfcd88788"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v2.0.0/Scale-Producer-Windows-2.0.0-setup.exe",
+    "sha256": "751effd4c4f0c88ec9beaa0f2165e0c1e02bfc57ce8b2f2a11c9b858fe37ef27"
   }
 }
