@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.3.2",
-  "notes": "Scale Producer 1.3.2: One-click Make Hallmark Short handoff to Scale Video Editor across macOS, Windows, and MCP tool #21 (open_in_hallmark_short); automatic best-clip resolution and atomic scale-studio-handoff.json handoff; updated localizations and user guides.",
+  "version": "1.4.0",
+  "notes": "Scale Producer 1.4.0: Free-floating draggable & resizable pop-out teleprompter with saved multi-monitor bounds and one-click Snap to Notch / Snap to Top; Demo Mode toggle (Shift+Cmd+D / Ctrl+Shift+D + MCP set_demo_mode) for Zoom, screen shares & screenshots; synchronized multi-display, multi-camera, and multi-microphone recording with aligned Timeline Editor lanes and FilmCraft handoff.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.2/Scale-Producer-macOS-1.3.2.zip",
-    "sha256": "1857a399e0dc08ddc791fec94e7dce2c61fb1dbae719c91fb378b49fa818a3bf"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.0/Scale-Producer-macOS-1.4.0.zip",
+    "sha256": "120f81a4384cfbf702eb85463d3fa3f8bce599da2fdacace31fa0cafa244983a"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.3.2/Scale-Producer-Windows-1.3.2-setup.exe",
-    "sha256": "fc3ae91e64207c33d4a2f68c2a0f632bd2b9470dfb8277a1fb5b02b179c52918"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.0/Scale-Producer-Windows-1.4.0-setup.exe",
+    "sha256": "f3f9604954e4080a4bc906ca23cb926aeb98d37c5e742d0e0cf8e8680a2fd99e"
   }
 }
