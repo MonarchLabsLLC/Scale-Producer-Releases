@@ -1,13 +1,13 @@
 {
   "product": "Scale Producer",
-  "version": "1.4.0",
-  "notes": "Scale Producer 1.4.0: Free-floating draggable & resizable pop-out teleprompter with saved multi-monitor bounds and one-click Snap to Notch / Snap to Top; Demo Mode toggle (Shift+Cmd+D / Ctrl+Shift+D + MCP set_demo_mode) for Zoom, screen shares & screenshots; synchronized multi-display, multi-camera, and multi-microphone recording with aligned Timeline Editor lanes and FilmCraft handoff.",
+  "version": "1.4.1",
+  "notes": "Scale Producer 1.4.1: Smooth AppKit drag handle and blank-toolbar dragging on the popped-out teleprompter with 200ms debounced frame saving; opaque theme-matched titlebar with zero bleed-through; wider 860px default toolbar with crisp Demo, Hidden/Visible, and Snap Top controls; renamed Make Hallmark Short to Make Viral Short across macOS, Windows, guides & locales; and post-update macOS Screen Recording re-toggle guidance.",
   "macOS": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.0/Scale-Producer-macOS-1.4.0.zip",
-    "sha256": "120f81a4384cfbf702eb85463d3fa3f8bce599da2fdacace31fa0cafa244983a"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.1/Scale-Producer-macOS-1.4.1.zip",
+    "sha256": "34d12764805d1c20f635feba612f3edfd660140a7621e68687480e56df134561"
   },
   "windows": {
-    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.0/Scale-Producer-Windows-1.4.0-setup.exe",
-    "sha256": "f3f9604954e4080a4bc906ca23cb926aeb98d37c5e742d0e0cf8e8680a2fd99e"
+    "url": "https://github.com/MonarchLabsLLC/Scale-Producer-Releases/releases/download/v1.4.1/Scale-Producer-Windows-1.4.1-setup.exe",
+    "sha256": "901a7c6e225c8bc57359979d66786fcbd222c4c2742291496c7c362ae90fea97"
   }
 }
